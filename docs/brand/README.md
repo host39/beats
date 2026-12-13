@@ -1,10 +1,10 @@
-# beats brand kit
+# beats Brand Kit
 
-v1, December 2026. The brand for **beats**, robust, modern music applications you host yourself. It uses the palette and fonts of the [Host39 brand kit](https://github.com/host39/.github/tree/main/brandkit).
+The brand for **beats**, robust, modern music applications you host yourself. It uses the palette and fonts of the [Host39 brand kit](https://github.com/host39/.github/tree/main/brandkit).
 
 The logo is **the record**: a line-drawn disc on the Host39 rounded square, with an ember label at its centre. The light version (paper tile with a mist edge) is the default. The dark version (ink tile) is for dark surfaces.
 
-## What's inside
+## What's Inside
 
 - `logo/svg` and `logo/png`: every form of the logo.
   - `beats-icon`: the record on its tile. `-dark` is the ink tile, `-on-dark` lifts the tile to #2E3C47 for very dark backgrounds.
@@ -16,19 +16,20 @@ The logo is **the record**: a line-drawn disc on the Host39 rounded square, with
 - `social`: `github-avatar-500` and `banner-1280x640` (repo social preview, README header), plus a dark banner.
 - `colors`: `palette.css` (CSS variables as light-dark() pairs), `tokens.json` and `palette.png`.
 
-## Quick use
+## Quick Use
 
 Repo social preview: Settings, General, Social preview, upload `docs/brand/social/banner-1280x640.png`.
 
 README header (paths are from the repository root; the kit sits in `docs/brand/`):
 
 ```html
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/brand/logo/svg/beats-lockup-white.svg">
-    <img alt="beats" src="docs/brand/logo/svg/beats-lockup.svg" width="260">
-  </picture>
-</p>
+<div align="center">
+
+<img src="docs/brand/logo/svg/beats-icon.svg" width="88" height="88" alt="" />
+
+# beats
+
+</div>
 ```
 
 Website `<head>`:
