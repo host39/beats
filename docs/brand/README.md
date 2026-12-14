@@ -1,6 +1,6 @@
 # beats Brand Kit
 
-The brand for **beats**, robust, modern music applications you host yourself. It uses the palette and fonts of the [Host39 brand kit](https://github.com/host39/.github/tree/main/brandkit).
+The brand for **beats**, robust, modern music applications you host yourself. It uses the palette and fonts of the [Host39 brand kit](https://github.com/host39/.github/tree/main/docs/brand).
 
 The logo is **the record**: a line-drawn disc on the Host39 rounded square, with an ember label at its centre. The light version (paper tile with a mist edge) is the default. The dark version (ink tile) is for dark surfaces.
 
